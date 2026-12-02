@@ -127,7 +127,7 @@ if (typeof document !== "undefined") {
           <li><span>Deaths</span>${fmt(p.deaths)}</li>
           <li><span>On foot</span>${fmt(p.km)} km</li>
         </ul>
-        <div class="c-foot">${bedrock ? "Bedrock · " : ""}${when}</div>
+        <div class="c-foot">${when}</div>
       </article>`;
     }).join("");
     hydrateBedrock();

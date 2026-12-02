@@ -1,13 +1,13 @@
 # Furball SMP Website
 
-The website for **Furball SMP**, a small survival Minecraft community (Java and Bedrock).
+The website for **Furball SMP**, a small Java Edition survival Minecraft community.
 It's a plain static site with no build step and no framework: HTML, CSS and a little JavaScript, in a blocky Minecraft style.
 
 Live site: https://www.furballsmp.online
 
 ## Features
 
-- **Landing page** with server IP copy button, feature cards, "how to join" steps, house rules and Java and Bedrock connection info
+- **Landing page** with server IP copy button, feature cards, "how to join" steps, house rules and Java Edition connection info
 - **Players page** with a live trading card for every player: skin, rarity, playtime, blocks mined, mob kills, deaths and distance, plus search, sorting and an "online now" filter
 - **Seasonal themes**, such as the Halloween theme and its event guide
 - **Live chat** through [Crisp](https://crisp.chat)
